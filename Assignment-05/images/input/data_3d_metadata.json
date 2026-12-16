@@ -1,0 +1,22 @@
+{
+  "source": "synthetic; instructor data not supplied",
+  "seed": 42,
+  "total_points": 240,
+  "generated_inliers": 180,
+  "generated_outliers": 60,
+  "reference_plane": [
+    -0.5,
+    0.3,
+    1.0,
+    -2.0
+  ],
+  "normalized_reference_plane": [
+    -0.4319342127906801,
+    0.25916052767440806,
+    0.8638684255813602,
+    -1.7277368511627205
+  ],
+  "perpendicular_noise_sigma": 0.08,
+  "minimum_outlier_distance": 0.75,
+  "recommended_ransac_threshold": 0.25
+}

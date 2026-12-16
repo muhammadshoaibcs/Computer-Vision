@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+images/output/*
+!images/output/.gitkeep
+images/input/points_2d.csv
+images/input/01_points_2d.png
+# data.txt is a synthetic dataset and is intentionally tracked.
